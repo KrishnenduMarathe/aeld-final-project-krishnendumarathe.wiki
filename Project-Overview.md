@@ -1,11 +1,15 @@
 # Overview
 
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+For the final project, I'm creating a navigation system using Avoidance sensor to help people in zero visibility environment or with visual impairment to understand their surrounding. The project will use a Buzzer to alert the user of upcoming obstacles.
 
 ## Project Goals & Motivation
-1. 
+1. Create custom linux image (Buildroot)
+2. Interface with the Avoidance sensor to detect obstacles (GPIO)
+3. Interface with the Buzzer to trigger alert from user space (GPIO)
+4. Write a user space application to handle the logic for the navigation system
 
 ## Block Diagram
+![AESD Final Project Block Diagram](https://github.com/user-attachments/assets/81142714-a64e-4d02-b015-56ccadff8e87)
 
 # Target Build System
 
