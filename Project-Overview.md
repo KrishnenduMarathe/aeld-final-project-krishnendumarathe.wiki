@@ -9,7 +9,7 @@ For the final project, I'm creating a navigation system using Avoidance sensor t
 4. Write a user space application to handle the logic for the navigation system
 
 ## Block Diagram
-<img width="761" height="371" alt="aesd-final-project-block-diagram" src="https://github.com/user-attachments/assets/737dda42-59dd-48d6-b2dc-71c48d05f4d8" />
+<img width="761" height="371" alt="aesd-final-project-block-diagram" src="https://github.com/KrishnenduMarathe/aeld-final-project-krishnendumarathe/blob/main/data/aesd-final-project-block-diagram.png?raw=true" />
 
 
 # Target Build System
