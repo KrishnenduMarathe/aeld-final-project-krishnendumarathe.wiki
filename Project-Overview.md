@@ -39,9 +39,11 @@ We request X additional repositories for application Y and Z.
 # Group Overview
 
 TBD: Fill in this section for group projects, delete it for individual projects
-Team project members:
+
+## Team project members:
 
 TBD: list members. List high level role in the project for each member
-Schedule Page
 
-TBD: Include link to shared schedule wiki page below.
+# Schedule Page
+
+[Schedule Page](https://github.com/users/KrishnenduMarathe/projects/1/views/1)
