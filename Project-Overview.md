@@ -1,5 +1,7 @@
 # Overview
 
+`This is a Solo Project so you won't find a Group related sections`
+
 For the final project, I'm creating a navigation system using Infrared sensor to help people in zero visibility environment or with visual impairment to understand their surrounding. The project will use a Buzzer to alert the user of upcoming obstacles.
 
 ## Project Goals & Motivation
@@ -22,7 +24,7 @@ Since this is an Coursera course, I've bought Raspberry Pi Zero W. I'll be using
 
 # Open Source Projects Used
 
-NA
+Not using any open source projeccts for this project
 
 # Previously Discussed Content
 
@@ -38,15 +40,15 @@ NA
 
 # Shared Material
 
-NA
+Not using any material from any other course work or personal project
 
 # Source Code Organization
 
-Buildroot will be hosted at [TBD]
+Buildroot will be hosted at [Stepsafe-Buildroot](https://github.com/KrishnenduMarathe/stepsafe-buildroot)
 
-Linux Drivers for KY012 Buzzer and KY032 Avoidance sensor will be hosted at [TBD]
+Linux Drivers for KY012 Buzzer and KY032 Avoidance sensor will be hosted at [Stepsafe-Drivers-and-App](https://github.com/KrishnenduMarathe/stepsafe-drivers-and-app)
 
-User Application code will be hosted at [TBD]
+User Application code will be hosted at [Stepsafe-Drivers-and-App](https://github.com/KrishnenduMarathe/stepsafe-drivers-and-app)
 
 # Schedule Page
 
