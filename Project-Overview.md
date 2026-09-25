@@ -1,10 +1,10 @@
 # Overview
 
-For the final project, I'm creating a navigation system using Avoidance sensor to help people in zero visibility environment or with visual impairment to understand their surrounding. The project will use a Buzzer to alert the user of upcoming obstacles.
+For the final project, I'm creating a navigation system using Infrared sensor to help people in zero visibility environment or with visual impairment to understand their surrounding. The project will use a Buzzer to alert the user of upcoming obstacles.
 
 ## Project Goals & Motivation
 1. Create custom linux image (Buildroot)
-2. Interface with the Avoidance sensor to detect obstacles (GPIO)
+2. Interface with the Infrared sensor to detect obstacles (GPIO)
 3. Interface with the Buzzer to trigger alert from user space (GPIO)
 4. Write a user space application to handle the logic for the navigation system
 
