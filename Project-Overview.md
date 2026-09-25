@@ -1,6 +1,6 @@
 # Overview
 
-`This is a Solo Project so you won't find a Group related sections`
+`This is a Solo Project so you won't find any Group related sections`
 
 For the final project, I'm creating a navigation system using Infrared sensor to help people in zero visibility environment or with visual impairment to understand their surrounding. The project will use a Buzzer to alert the user of upcoming obstacles.
 
