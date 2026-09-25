@@ -24,7 +24,7 @@ Since this is an Coursera course, I've bought Raspberry Pi Zero W. I'll be using
 
 # Open Source Projects Used
 
-Not using any open source projeccts for this project
+[Buildroot](https://github.com/buildroot/buildroot)
 
 # Previously Discussed Content
 
