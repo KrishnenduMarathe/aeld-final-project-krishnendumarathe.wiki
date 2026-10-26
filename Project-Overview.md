@@ -36,7 +36,7 @@ Since this is an Coursera course, I've bought Raspberry Pi Zero W. I'll be using
 
 1. Custom linux embedded linux image using Buildroot for Raspberry PI Zero W
 2. Linux Device Driver for KY012 Buzzer sensor (GPIO)
-3. Linux Device Driver for KY032 Avoidance sensor (GPIO)
+3. Linux Device Driver for IR Avoidance sensor (GPIO)
 
 # Shared Material
 
@@ -46,7 +46,7 @@ Not using any material from any other course work or personal project
 
 Buildroot will be hosted at [Stepsafe-Buildroot](https://github.com/KrishnenduMarathe/stepsafe-buildroot)
 
-Linux Drivers for KY012 Buzzer and KY032 Avoidance sensor will be hosted at [Stepsafe-Drivers-and-App](https://github.com/KrishnenduMarathe/stepsafe-drivers-and-app)
+Linux Drivers for KY012 Buzzer and IR Avoidance sensor will be hosted at [Stepsafe-Drivers-and-App](https://github.com/KrishnenduMarathe/stepsafe-drivers-and-app)
 
 User Application code will be hosted at [Stepsafe-Drivers-and-App](https://github.com/KrishnenduMarathe/stepsafe-drivers-and-app)
 
